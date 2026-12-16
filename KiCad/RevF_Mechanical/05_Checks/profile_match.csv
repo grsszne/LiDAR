@@ -1,0 +1,4 @@
+station,profile,envelopes checked,DXF with holes mm3,F32 STEP mm3,absolute volume delta mm3,largest bound delta mm
+E01,M01,21,5377.841102,5377.841102,0,0
+L01,M01,105,5377.841102,5377.841102,0,0
+A07,A07,6,1437.278639,1437.278639,0,0

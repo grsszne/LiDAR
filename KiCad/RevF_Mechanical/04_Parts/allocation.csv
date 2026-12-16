@@ -1,0 +1,47 @@
+BOM key,order reference,item,positions and spares allocated,project usage,supplier,link
+3V3,Diodes AP63203WU-7,12 V to 3.3 V buck,2,2,LCSC,https://www.lcsc.com/product-detail/C780769.html
+5V,Diodes AP63205WU-7,12 V to 5 V buck,1,1,LCSC,https://www.lcsc.com/product-detail/C2071056.html
+C100,Panasonic EEU-FR1E101B,100 µF 25 V bus reservoir,2,2,DigiKey,https://www.digikey.com/en/products/detail/panasonic-electronic-components/EEU-FR1E101B/2504119
+C22N,Samsung CL10B223KB8NNNC,22 nF flying cap,1,1,DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B223KB8NNNC/3886762
+C2U,Samsung CL10A225KO8NNNC,2.2 µF 16 V 0603,1,1,DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10A225KO8NNNC/3889126
+C3U,Espressif ESP32-C3-WROOM-02U-N4,4 MB external-antenna radio,2,2,DigiKey,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-C3-WROOM-02U-N4/15222540
+C47N,Samsung CL10B473KB8NNNC,47 nF flying cap,1,1,DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B473KB8NNNC/3889149
+C680,Panasonic EEU-FR1A681B,680 µF 10 V range bypass,1,1,DigiKey,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1A681B/2504115
+CAP,Yageo CC0603KRX7R9BB104,100 nF 50 V 0603,32,32,LCSC,https://www.lcsc.com/product-detail/C14663.html
+CB1,Samsung CL10A105KA8NNNC,1 µF 0603,8,8,LCSC,https://www.lcsc.com/product-detail/C5673.html
+CB10,Samsung CL21A106KAYNNNE,10 µF 25 V 0805,11,11,LCSC,https://www.lcsc.com/product-detail/C15850.html
+CB22,Samsung CL21A226MOQNNNE,22 µF 16 V 0805,9,9,LCSC,https://www.lcsc.com/product-detail/C98190.html
+CP1,Samsung CL21B105KAFNNNG,1 µF 25 V X7R,2,2,DigiKey,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNG/3894465
+CX,HRE CAI0603C0G330J500JT,33 pF C0G 50 V 0603,5,5,LCSC,https://www.lcsc.com/product-detail/C42371863.html
+DM,Hirose DM3AT-SF-PEJM5,Push-push microSD socket,1,1,DigiKey,https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533566
+DRV,TI DRV8316CTRGFR,Three phase pitch driver with current sense,1,1,DigiKey,https://www.digikey.com/en/products/detail/texas-instruments/DRV8316CTRGFR/17395021
+FET,AOS AO4407A,P-channel reverse connection guard,1,1,DigiKey,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO4407A/1855794
+G4,ST STM32G474RET6,LQFP64 real-time motion and timing MCU,1,1,DigiKey,https://www.digikey.com/en/products/detail/stmicroelectronics/STM32G474RET6/10326780
+IND3,Bourns SRP5030TA-4R7M,4.7 µH common supply inductors,2,2,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/SRP5030TA-4R7M/5429673
+IND5,Bourns SRP5030TA-4R7M,4.7 µH shielded power inductor,1,1,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/SRP5030TA-4R7M/5429673
+J2,JST B2B-PH-K-S,Vertical 2-way PH,3,3,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-PH-K-S/926611
+J3,JST B3B-PH-K-S,Vertical 3-way PH,1,1,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612
+J4,JST B4B-PH-K-S,Vertical 4-way PH,1,1,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B4B-PH-K-S/926613
+J6,JST B6B-PH-K-S,Vertical 6-way PH,1,1,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B6B-PH-K-S/926615
+J7,JST B7B-PH-K-S,Vertical 7-way PH,1,1,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B7B-PH-K-S/926616
+JS4,JST S4B-PH-K-S,Side entry 4-way PH,1,1,DigiKey,https://www.digikey.com/en/products/detail/jst-sales-america-inc/S4B-PH-K-S/926628
+MA,MPS MAQ600AGQE-0000-AEC1-Z,"16-bit SPI angle sensor, 3 × 3 QFN",3,3,MPS,https://www.monolithicpower.com/en/products/automotive-aecq-grade/sensors/position-sensors/maq600a.html
+PTC,Bourns MF-MSMF150/24X-2,1.5 A hold PTC,1,1,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF150-24X-2/2045649
+PULSE,Pulse W3921B0100,2.4 GHz flex antenna and U.FL cable,2,2,DigiKey,https://www.digikey.com/en/products/detail/pulse-electronics/W3921B0100/7667486
+QF,Diodes 2N7002-7-F,Open-drain translation,2,2,DigiKey,https://www.digikey.com/en/products/detail/diodes-incorporated/2N7002-7-F/717681
+R100,UNI-ROYAL 0603WAF1000T5E,100 Ω 1% 0603,7,7,LCSC,https://www.lcsc.com/product-detail/C22775.html
+R10K,UNI-ROYAL 0603WAF1002T5E,10 kΩ 1% 0603,32,32,LCSC,https://www.lcsc.com/product-detail/C25804.html
+R15,UNI-ROYAL 0603WAF1501T5E,1.5 kΩ 1% 0603,2,2,LCSC,https://www.lcsc.com/product-detail/C22843.html
+R1K,Yageo RC0603FR-071KL,1 kΩ 1% 0603,4,4,DigiKey,https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843
+R22,Yageo AC0603FR-0722RL,22 Ω 1%,1,1,DigiKey,https://www.digikey.com/en/products/detail/yageo/AC0603FR-0722RL/5895927
+R33,UNI-ROYAL 0603WAF330JT5E,33 Ω 1% 0603,17,17,LCSC,https://www.lcsc.com/product-detail/C23140.html
+R47K,Yageo RC0603FR-0747KL,47 kΩ 1%,1,1,DigiKey,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0747KL/730200
+R51,Yageo RC0603FR-075K1L,5.1 kΩ,1,1,DigiKey,https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/730215
+SD,Adafruit 5252,512 MB microSD,1,1,Adafruit,https://www.adafruit.com/product/5252
+SENSE,Yageo RL1206FR-070R36L,"360 mΩ 1% 1206 current shunt, ¼ W",2,2,DigiKey,https://www.digikey.com/en/products/detail/yageo/RL1206FR-070R36L/5925077
+SW,E-Switch TL1105VF160R,Right-angle momentary stop request,1,1,DigiKey,https://www.digikey.com/en/products/detail/e-switch/TL1105VF160R/1805459
+TEMP,Murata NCP18XH103F03RB,10 kΩ NTC 0603,2,2,DigiKey,https://www.digikey.com/en/products/detail/murata-electronics/NCP18XH103F03RB/1644681
+TMC,ADI TMC2209-LA-T,QFN28 azimuth driver,1,1,DigiKey,https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/TMC2209-LA-T/10232491
+TVS,Littelfuse SMBJ13A,13 V standoff TVS,2,2,DigiKey,https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ13A/285975
+XTAL,YXC X32258MSB4SI,8 MHz HSE reference,1,1,LCSC,https://www.lcsc.com/product-detail/C2682774.html
+ZG,Diodes BZT52C15-7-F,15 V gate protection,1,1,DigiKey,https://www.digikey.com/en/products/detail/diodes-incorporated/BZT52C15-7-F/755469

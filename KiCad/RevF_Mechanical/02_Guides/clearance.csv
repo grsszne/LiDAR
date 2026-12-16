@@ -1,0 +1,10 @@
+blank,region,x mm,y mm,size mm,mechanical allowance
+M01,H1,14.75,-32.6,8.3,"Both faces. B01 posts on B side for E01 and T11 posts on F side for L01. Confirm screw, mask and tooling."
+M01,H2,-10.8,-32.6,8.3,"Both faces. B01 posts on B side for E01 and T11 posts on F side for L01. Confirm screw, mask and tooling."
+M01,H3,14.75,7.4,8.3,"Both faces. B01 posts on B side for E01 and T11 posts on F side for L01. Confirm screw, mask and tooling."
+M01,H4,-14.8,9.4,8.3,"Both faces. B01 posts on B side for E01 and T11 posts on F side for L01. Confirm screw, mask and tooling."
+A07,H1,9.177223,13.106433,7,Bottom A10 head and tool clearance. Keep upper deck seating surface flush.
+A07,H2,-9.177223,13.106433,7,Bottom A10 head and tool clearance. Keep upper deck seating surface flush.
+A07,H3,-11.313708,-11.313708,7,Bottom A10 head and tool clearance. Keep upper deck seating surface flush.
+A07,H4,11.313708,-11.313708,7,Bottom A10 head and tool clearance. Keep upper deck seating surface flush.
+A07,H04 window,0,-15,"10.30 x 6, R1.70","Deck opening over top solder lands. No relief in ring itself. Verify seven conductors, fillets and strain relief."

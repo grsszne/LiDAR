@@ -1,0 +1,52 @@
+assembly,station,family,loom,pin proposal,signal,check
+E01,E32,PH2,W03 + W04,1,RAW12,"Jack centre positive, sleeve return, isolate switched lug. Check with meter"
+E01,E32,PH2,W03 + W04,2,GND,
+E01,E30,PH2,W01,1,BUS12,Protected output to fixed capsule pair
+E01,E30,PH2,W01,2,GND,
+E01,E31,PH4,W02,1,A1,Identify phase pairs by resistance with power removed
+E01,E31,PH4,W02,2,A2,
+E01,E31,PH4,W02,3,B1,
+E01,E31,PH4,W02,4,B2,
+E01,E20,pads,service,1,GND,Decreasing local x (legacy ascending u). Board powered separately
+E01,E20,pads,service,2,PROG_RX,
+E01,E20,pads,service,3,PROG_TX,
+E01,E20,pads,service,4,BOOT9,
+L01,L33,PH2,W11,1,BUS12,Input from rotating pair. Same circuit and footprint as E30
+L01,L33,PH2,W11,2,GND,
+L01,L30,PH6,W13 + W14,1,RANGE5,Red / orange / yellow / green / blue / black for the documented v3HP. Confirm individual conductors and termination. Board-side PH6 only.
+L01,L30,PH6,W13 + W14,2,PEN,
+L01,L30,PH6,W13 + W14,3,BUSY,
+L01,L30,PH6,W13 + W14,4,SCL,
+L01,L30,PH6,W13 + W14,5,SDA,
+L01,L30,PH6,W13 + W14,6,GND,
+L01,L31,PH3,W17,1,U,"FIT1034 phases, identify direction at low current"
+L01,L31,PH3,W17,2,V,
+L01,L31,PH3,W17,3,W,
+L01,L32,PH7,W12,1,3V3,"Keep ground close to clock, split at A07"
+L01,L32,PH7,W12,2,AZ_A_nCS,
+L01,L32,PH7,W12,3,ANG_CMD,
+L01,L32,PH7,W12,4,ANG_CLK,
+L01,L32,PH7,W12,5,GND,
+L01,L32,PH7,W12,6,ANG_RETURN,
+L01,L32,PH7,W12,7,AZ_B_nCS,
+L01,F06,PH4 side,W22,1,GND,Black red yellow blue. Match by signal and fan drawing
+L01,F06,PH4 side,W22,2,BUS12,
+L01,F06,PH4 side,W22,3,FAN_FG,
+L01,F06,PH4 side,W22,4,FAN_CTL,
+L01,L42,pads,service,1,GND,Decreasing local x (legacy ascending u). Board powered separately
+L01,L42,pads,service,2,PROG_RX,
+L01,L42,pads,service,3,PROG_TX,
+L01,L42,pads,service,4,BOOT9,
+L01,L40,pads,service,1,3V3,"Decreasing local x (legacy ascending u). VTref sense, no power injection"
+L01,L40,pads,service,2,GND,
+L01,L40,pads,service,3,SWDIO,
+L01,L40,pads,service,4,SWCLK,
+L01,L40,pads,service,5,nRST,
+L01,L40,pads,service,6,SWO,
+A07,A07,solder,W12,1,3V3,Use 7 pads in order. Dry-fit strain relief in -Y deck opening
+A07,A07,solder,W12,2,AZ_A_nCS,
+A07,A07,solder,W12,3,ANG_CMD,
+A07,A07,solder,W12,4,ANG_CLK,
+A07,A07,solder,W12,5,GND,
+A07,A07,solder,W12,6,ANG_RETURN,
+A07,A07,solder,W12,7,AZ_B_nCS,

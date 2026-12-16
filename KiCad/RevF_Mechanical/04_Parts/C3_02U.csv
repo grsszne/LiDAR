@@ -1,0 +1,20 @@
+module pad,module name,ACQ,BASE,design review
+1,3V3,3V3,3V3,"22 µF plus 100 nF at module, check dips during TX"
+2,EN,CHIP_EN,CHIP_EN,10k to 3V3 and 1 µF to ground. Cycle power to reset
+3,IO4,NC,TMC_ENN,"10k high disables. Keep inactive during ROM, reset and fault"
+4,IO5,NC,TMC_DIAG,Fault or stall input. No external pad JTAG in base
+5,IO6,NC,TMC_STEP,"RMT output, low at rest"
+6,IO7,NC,TMC_DIR,Choose before first edge
+7,IO8,STRAP8,STRAP8,10k high
+8,IO9,BOOT9,BOOT9,10k high. Hold low at reset for download
+9,GND,GND,GND,Short direct return
+10,IO10,NC,HALT_REQ,"10k high, button grounds, debounce in base"
+11,IO20,PROG_RX,PROG_RX,UART0 from fixture TX
+12,IO21,PROG_TX,PROG_TX,UART0 to fixture RX
+13,IO18,NC,NC,Reserve native USB D minus
+14,IO19,NC,NC,Reserve native USB D plus
+15,IO3,TO_RADIO,TMC_RX,"UART1 receive, from G4 TX or directly from PDN_UART"
+16,IO2,STRAP2,STRAP2,10k high
+17,IO1,FROM_RADIO,TMC_TX,"UART1 transmit, G4 RX or through 1k to PDN_UART"
+18,IO0,TEMP,TEMP,"ACQ high impedance, BASE ADC1_CH0. Check 1.65 V typical"
+19,GND,GND,GND,Thermal and RF pad per Espressif

@@ -1,0 +1,5 @@
+population,block,BOM key,qty per assembly,fit,order reference,item,layout review,source,link
+RING,Angle pair,MA,2,proposed,MPS MAQ600AGQE-0000-AEC1-Z,"16-bit SPI angle sensor, 3 × 3 QFN",CIPO damping at each sensor. AVDD and DVDD local bypass,MPS,https://www.monolithicpower.com/en/products/automotive-aecq-grade/sensors/position-sensors/maq600a.html
+RING,Angle pair,CB1,2,proposed,Samsung CL10A105KA8NNNC,1 µF 0603,CIPO damping at each sensor. AVDD and DVDD local bypass,LCSC,https://www.lcsc.com/product-detail/C5673.html
+RING,Angle pair,CAP,2,proposed,Yageo CC0603KRX7R9BB104,100 nF 50 V 0603,CIPO damping at each sensor. AVDD and DVDD local bypass,LCSC,https://www.lcsc.com/product-detail/C14663.html
+RING,Angle pair,R33,2,proposed,UNI-ROYAL 0603WAF330JT5E,33 Ω 1% 0603,CIPO damping at each sensor. AVDD and DVDD local bypass,LCSC,https://www.lcsc.com/product-detail/C23140.html

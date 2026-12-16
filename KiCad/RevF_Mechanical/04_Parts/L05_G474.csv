@@ -1,0 +1,65 @@
+LQFP64,pad,signal,suggested function,design review
+1,VBAT,3V3,supply,"Digital 3.3 V, no battery"
+2,PC13,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+3,PC14,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+4,PC15,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+5,PF0,HSE_IN,OSC_IN,"8 MHz crystal, qualify load"
+6,PF1,HSE_OUT,OSC_OUT,Keep loop small and isolated
+7,PG10,nRST,NRST,"Keep as reset, to SWD and local 100 nF"
+8,PC0,CSA_A,ADC1_IN6,"DRV 40, injected with B"
+9,PC1,CSA_B,ADC2_IN7,"DRV 39, simultaneous with A"
+10,PC2,CSA_C,ADC1_IN8,"DRV 38, diagnostic rank, check valid sampling window"
+11,PC3,TEMP,ADC2_IN9,"10k upper and 10k NTC lower, C3 GPIO0 stays high Z in head"
+12,PA0,BUSY,AF1 TIM2_CH1,Both edges on IC1. Begin low and require a complete rise-fall pair each trigger
+13,PA1,AZ_A_nCS,AF1 TIM2_CH2,"High Z input loopback of PC4, falling edge"
+14,PA2,TO_RADIO,AF7 USART2_TX,2 Mbaud to C3 IO3
+15,VSS,GND,return,Ground plane
+16,VDD,3V3,supply,100 nF per pair plus local bulk
+17,PA3,FROM_RADIO,AF7 USART2_RX,2 Mbaud from C3 IO1
+18,PA4,SD_nCS,GPIO out,Pull high
+19,PA5,ANG_CLK,AF5 SPI1_SCK,"Mode 0, 10 MHz, 16 beats"
+20,PA6,ANG_RETURN,AF5 SPI1_MISO,One active select at a time
+21,PA7,ANG_CMD,AF5 SPI1_MOSI,All zero for angle
+22,PC4,AZ_A_nCS,GPIO out,"A07 reader at u negative, pull up"
+23,PC5,AZ_B_nCS,GPIO out,"A07 reader at u positive, pull up"
+24,PB0,EL_nCS,GPIO out,"Local pitch reader, pull up"
+25,PB1,FAN_INV,AF2 TIM3_CH4,"2N7002 gate, 25 kHz, high pulls fan command low"
+26,PB2,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+27,VSSA,GND,return,Quiet ADC return
+28,VREF+,3V3A,reference,"Bypass at pin, disable VREFBUF"
+29,VDDA,3V3A,supply,Local analog bypass
+30,PB10,AZ_B_nCS,AF1 TIM2_CH3,"High Z input loopback of PC5, falling edge"
+31,VSS,GND,return,Ground plane
+32,VDD,3V3,supply,100 nF per pair plus local bulk
+33,PB11,EL_nCS,AF1 TIM2_CH4,"High Z input loopback of PB0, falling edge"
+34,PB12,nFAULT,AF6 TIM1_BKIN,"Active low latched break, no auto restart"
+35,PB13,SD_CLK,AF5 SPI2_SCK,"Init at 312.5 kHz on 80 MHz PCLK1, then 10 MHz"
+36,PB14,SD_MISO,AF5 SPI2_MISO,DAT0
+37,PB15,SD_MOSI,AF5 SPI2_MOSI,CMD
+38,PC6,LIDAR_KILL,GPIO out,High sinks orange via 2N7002. Leave off on reset
+39,PC7,CARD_PRESENT,GPIO input,"Switch to GND, pull up if fitted"
+40,PC8,DRV_OFF,GPIO out,"DRV pin 21, pull high to tri-state"
+41,PC9,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+42,PA8,PWM_A,AF6 TIM1_CH1,DRV pin 27
+43,PA9,PWM_B,AF6 TIM1_CH2,DRV pin 29
+44,PA10,PWM_C,AF6 TIM1_CH3,DRV pin 31
+45,PA11,PWM_GATE,AF11 TIM1_CH4,"Drive INLA 28, INLB 30 and INLC 32 together. Forced active on run, low on break or reset"
+46,PA12,DRV_nSLEEP,GPIO out,"DRV pin 23, pull low"
+47,VSS,GND,return,Ground plane
+48,VDD,3V3,supply,100 nF per pair plus local bulk
+49,PA13,SWDIO,AF0,Do not reassign
+50,PA14,SWCLK,AF0,Do not reassign
+51,PA15,SCL,AF4 I2C1_SCL,"Open drain, keep SWD only and disable full JTAG"
+52,PC10,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+53,PC11,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+54,PC12,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+55,PD2,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+56,PB3,SWO,AF0,Optional trace
+57,PB4,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+58,PB5,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+59,PB6,NC,reserve,Keep unused GPIO in analog mode after reset. Review UCPD dead battery pulls
+60,PB7,SDA,AF4 I2C1_SDA,Open drain
+61,PB8,BOOT0,BOOT,"Pull low, confirm option bytes"
+62,PB9,FAN_FG,AF2 TIM4_CH4,"Open collector, pull to 3V3, extend period across wraps"
+63,VSS,GND,return,Ground plane
+64,VDD,3V3,supply,100 nF per pair plus local bulk
